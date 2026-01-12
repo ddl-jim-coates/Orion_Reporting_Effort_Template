@@ -1,0 +1,14 @@
+Instructions
+
+Copy PDF_READER.py and RUNNER.py files to Domino's folder "X/xyz". This "xyz" folder must be visible and accessible
+for every users. 
+
+Edit following paths in "Test Study ABC\Data\aCRF\CRF_READER_.bat" file:
+set "SOURCE_FOLDER=W:\Development_projects\New SDTM system sandbox\Repository\Annotation Scripts"
+set "SOURCE_PATH=W:\Development_projects\New SDTM system sandbox\Repository\Annotation Scripts"
+Update those according to "X/xyz" locations. 
+
+Create user specific folders (which persist over restart loop) and edit following paths in CRF_READER_.bat file
+to match user specific folder:
+set "USER_FOLDER=%APPDATA%\Annotation Scripts"
+set "USER_PATH=%APPDATA%\Annotation Scripts"
